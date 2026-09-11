@@ -17,8 +17,7 @@ This project is a resume parsing and candidate-job matching system. It uses a cu
 - Python
 - Flask
 - spaCy
-- PostgreSQL / Supabase
-- scikit-learn
+- PostgreSQL 
 - PDFPlumber
 - python-docx
 - Label Studio
