@@ -39,7 +39,7 @@ jobs:
           try:
               conn = psycopg2.connect(db_uri)
               cursor = conn.cursor()
-              cursor.execute('SELECT 1;')
+              cursor.execute('SELECT current_timestamp;')
               result = cursor.fetchone()
               cursor.close()
               conn.close()
